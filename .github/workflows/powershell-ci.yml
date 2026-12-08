@@ -26,11 +26,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Test sysinfo with Pester
-        shell: ${{ matrix.shell }}
-        run: |
-          $PSVersionTable.PSVersion
-          Install-Module Pester -RequiredVersion 5.7.1 -Scope CurrentUser -Force -SkipPublisherCheck
-          Import-Module Pester -RequiredVersion 5.7.1
-          Update-FormatData -PrependPath ./PowerShell/Formats/sysinfo.format.ps1xml
-          Invoke-Pester -Path ./tests/PowerShell -CI
+      - name: Test sysinfo in Windows PowerShell
+        if: matrix.shell == 'powershell'
+        shell: powershell
+        run: ./tests/PowerShell/Invoke-SysInfoTests.ps1
+
+      - name: Test sysinfo in PowerShell 7
+        if: matrix.shell == 'pwsh'
+        shell: pwsh
+        run: ./tests/PowerShell/Invoke-SysInfoTests.ps1
