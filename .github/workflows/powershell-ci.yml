@@ -1,0 +1,36 @@
+name: PowerShell CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  sysinfo:
+    name: sysinfo (${{ matrix.edition }})
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - edition: Windows PowerShell 5.1
+            shell: powershell
+          - edition: PowerShell 7
+            shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Test sysinfo with Pester
+        shell: ${{ matrix.shell }}
+        run: |
+          $PSVersionTable.PSVersion
+          Install-Module Pester -RequiredVersion 5.7.1 -Scope CurrentUser -Force -SkipPublisherCheck
+          Import-Module Pester -RequiredVersion 5.7.1
+          Update-FormatData -PrependPath ./PowerShell/Formats/sysinfo.format.ps1xml
+          Invoke-Pester -Path ./tests/PowerShell -CI
