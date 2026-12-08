@@ -1,0 +1,3358 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "powershell.l",
+      "name": "l",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza --icons=auto --group-directories-first in PowerShell.",
+      "detailed_description": "Show a compact eza listing with directories first and automatic icons. Pass a path or additional eza options to inspect another location.",
+      "syntax": "l [eza options] [path ...]",
+      "examples": [
+        "l ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.ll",
+      "name": "ll",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza -lah --icons=auto --group-directories-first in PowerShell.",
+      "detailed_description": "Show a long eza listing with permissions, sizes, timestamps, and hidden files. Directories are grouped first, which makes the results easier to scan.",
+      "syntax": "ll [eza options] [path ...]",
+      "examples": [
+        "ll ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.la",
+      "name": "la",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza -a --icons=auto --group-directories-first in PowerShell.",
+      "detailed_description": "Show a compact eza listing that includes hidden entries and groups directories first. Useful for spotting dotfiles without a long-format table.",
+      "syntax": "la [eza options] [path ...]",
+      "examples": [
+        "la ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.e",
+      "name": "e",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza --icons=auto --group-directories-first in PowerShell.",
+      "detailed_description": "List the contents of the current directory or a supplied path with eza. Directories appear first, and icons are displayed automatically when the output supports them.",
+      "syntax": "e [eza options] [path ...]",
+      "examples": [
+        "e ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.el",
+      "name": "el",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza -lh --icons=auto --group-directories-first --git in PowerShell.",
+      "detailed_description": "Show a long eza listing with sizes, timestamps, and permissions. In a Git working tree the listing can also show file status, which helps identify changes without opening a separate status view.",
+      "syntax": "el [eza options] [path ...]",
+      "examples": [
+        "el ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.ela",
+      "name": "ela",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza -lah --icons=auto --group-directories-first --git in PowerShell.",
+      "detailed_description": "Show a long eza listing that includes hidden names such as dotfiles. Git status indicators are available inside a working tree.",
+      "syntax": "ela [eza options] [path ...]",
+      "examples": [
+        "ela ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.et",
+      "name": "et",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza --tree --level=2 --icons=auto in PowerShell.",
+      "detailed_description": "Display directories and files as an indented eza tree, limited to two levels. Use it to scan a project layout without descending through the entire tree.",
+      "syntax": "et [eza options] [path ...]",
+      "examples": [
+        "et ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.eta",
+      "name": "eta",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run eza --tree --level=2 --icons=auto --all in PowerShell.",
+      "detailed_description": "Display an eza tree limited to two levels and include hidden entries. Use it to check where dotfiles and hidden configuration directories sit in a project.",
+      "syntax": "eta [eza options] [path ...]",
+      "examples": [
+        "eta ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.b",
+      "name": "b",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run bat --paging=never in PowerShell.",
+      "detailed_description": "Print file contents with bat and disable its pager. Content goes straight to the terminal or pipeline, with bat's normal formatting rules still in effect.",
+      "syntax": "b [bat options] <file ...>",
+      "examples": [
+        "b README.md"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.bplain",
+      "name": "bplain",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run bat --style=plain --paging=never in PowerShell.",
+      "detailed_description": "Print file contents with bat's plain style and no pager. Useful when you want text without the usual line numbers, header, or grid.",
+      "syntax": "bplain [bat options] <file ...>",
+      "examples": [
+        "bplain README.md"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.rgi",
+      "name": "rgi",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run rg --ignore-case in PowerShell.",
+      "detailed_description": "Search file contents with ripgrep while ignoring case. Pass a pattern and optional paths. Matching lines are printed, and files are left untouched.",
+      "syntax": "rgi [rg options] <pattern> [path ...]",
+      "examples": [
+        "rgi 'TODO' ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.rgh",
+      "name": "rgh",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run rg --hidden in PowerShell.",
+      "detailed_description": "Search file contents with ripgrep and include hidden files and directories in traversal. Normal ignore rules still apply, so ignored files may remain excluded.",
+      "syntax": "rgh [rg options] <pattern> [path ...]",
+      "examples": [
+        "rgh 'TODO' ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.fdh",
+      "name": "fdh",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run fd --hidden in PowerShell.",
+      "detailed_description": "Find files or directories by name using fd, including hidden entries. Normal ignore rules still apply. The command prints matching paths.",
+      "syntax": "fdh [fd options] [pattern] [path ...]",
+      "examples": [
+        "fdh 'README' ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.home",
+      "name": "home",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run Set-Location -LiteralPath $HOME in PowerShell.",
+      "detailed_description": "Change the current shell's working directory to your home directory. The prompt may be the only visible change after a successful jump.",
+      "syntax": "home",
+      "examples": [
+        "home"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.cdrive",
+      "name": "cdrive",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run Set-Location -LiteralPath the configured Windows drive in PowerShell.",
+      "detailed_description": "Change the current working directory to the root of the C: drive. The destination must be available to the current shell.",
+      "syntax": "cdrive",
+      "examples": [
+        "cdrive"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.ddrive",
+      "name": "ddrive",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run Set-Location -LiteralPath the configured Windows drive in PowerShell.",
+      "detailed_description": "Change the current working directory to the root of the D: drive. The destination must be available to the current shell.",
+      "syntax": "ddrive",
+      "examples": [
+        "ddrive"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.edrive",
+      "name": "edrive",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run Set-Location -LiteralPath the configured Windows drive in PowerShell.",
+      "detailed_description": "Change the current working directory to the root of the E: drive. The destination must be available to the current shell.",
+      "syntax": "edrive",
+      "examples": [
+        "edrive"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.projects",
+      "name": "projects",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run Set-Location -LiteralPath \"$HOME\\Git\" in PowerShell.",
+      "detailed_description": "Change the current PowerShell location to the Git folder under your home directory. The directory must already exist.",
+      "syntax": "projects",
+      "examples": [
+        "projects"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.gs",
+      "name": "gs",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run git status --short --branch in PowerShell.",
+      "detailed_description": "Show the current Git branch and a compact summary of staged, unstaged, and untracked changes. Useful before switching branches or staging files.",
+      "syntax": "gs [git status options]",
+      "examples": [
+        "gs"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.gd",
+      "name": "gd",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run git diff in PowerShell.",
+      "detailed_description": "Show the Git diff for unstaged tracked changes by default. Pass Git options or revisions to inspect another comparison, such as staged changes with --cached.",
+      "syntax": "gd [git diff options] [revision ...] [-- path ...]",
+      "examples": [
+        "gd"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.glog",
+      "name": "glog",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run git log --oneline --graph --decorate -20 in PowerShell.",
+      "detailed_description": "Show up to 20 Git commits in a compact graph. Branch and tag decorations identify important refs, and extra arguments can narrow the history.",
+      "syntax": "glog [git log options] [revision ...] [-- path ...]",
+      "examples": [
+        "glog"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.gb",
+      "name": "gb",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Run git branch -vv in PowerShell.",
+      "detailed_description": "List local Git branches with their latest commit and tracking branch, where configured. Ahead or behind counts can reflect the locally known upstream state.",
+      "syntax": "gb [git branch options]",
+      "examples": [
+        "gb"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.hist",
+      "name": "hist",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Show PowerShell history.",
+      "detailed_description": "Read the command history for the current PowerShell session via Get-History. Use an ID or -Count to select entries. This is separate from PSReadLine's saved history.",
+      "syntax": "hist [id ...] [-Count <int>]",
+      "examples": [
+        "hist -Count 10"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.profileconfig",
+      "name": "profileconfig",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Open the shared PowerShell profile module directory.",
+      "detailed_description": "Change location to the shared Profile.d directory under Windows Documents. Run Get-ChildItem to see the profile modules, or open a specific script in your editor.",
+      "syntax": "profileconfig",
+      "examples": [
+        "profileconfig"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.reload",
+      "name": "reload",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Start a nested session of the current PowerShell edition.",
+      "detailed_description": "Launch a child shell using the executable from the current PowerShell edition. Startup profiles run in that child, and exit returns you to the original session.",
+      "syntax": "reload",
+      "examples": [
+        "reload"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.ips",
+      "name": "ips",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "List local IP addresses.",
+      "detailed_description": "Read the IP addresses assigned to local interfaces. Use the interface and address-family fields to distinguish adapters and IPv4 from IPv6.",
+      "syntax": "ips",
+      "examples": [
+        "ips"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.routes",
+      "name": "routes",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "List IP routes.",
+      "detailed_description": "Read the Windows routing table. The destination prefixes, next hops, interfaces, and metrics help explain where Windows sends traffic.",
+      "syntax": "routes",
+      "examples": [
+        "routes"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.ports",
+      "name": "ports",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "List listening TCP sockets and local UDP endpoints with their owning process IDs.",
+      "detailed_description": "Read TCP sockets in the Listen state and local UDP endpoints. Each row includes the protocol, local address and port, and owning process ID.",
+      "syntax": "ports",
+      "examples": [
+        "ports"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.listeners",
+      "name": "listeners",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "List TCP listeners and local UDP endpoints with owning process IDs and names.",
+      "detailed_description": "Read the same TCP listeners and UDP endpoints as ports, adding the owning process name when it can be resolved. Useful for identifying an application by its bound port.",
+      "syntax": "listeners",
+      "examples": [
+        "listeners"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.portcheck",
+      "name": "portcheck",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Show TCP listeners and UDP endpoints matching the local port.",
+      "detailed_description": "Filter listeners to an exact local port from 1 to 65535. It reports TCP listeners and UDP endpoints on this computer and does not attempt a remote connection.",
+      "syntax": "portcheck <port>",
+      "examples": [
+        "portcheck <port>"
+      ],
+      "notes": [
+        "Accepts ports 1 through 65535."
+      ]
+    },
+    {
+      "id": "powershell.mem",
+      "name": "mem",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Report physical memory use.",
+      "detailed_description": "Report physical RAM totals and current usage. Use it to check memory pressure on the local Windows computer.",
+      "syntax": "mem",
+      "examples": [
+        "mem"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.disks",
+      "name": "disks",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Report physical disk information.",
+      "detailed_description": "List physical disks and their reported properties. Use dfh instead when you need the amount of free space on mounted volumes.",
+      "syntax": "disks",
+      "examples": [
+        "disks"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.dfh",
+      "name": "dfh",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Report filesystem capacity.",
+      "detailed_description": "Show filesystem capacity and free space for Windows volumes. Use it to identify which drive is running low on space.",
+      "syntax": "dfh",
+      "examples": [
+        "dfh"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.svc",
+      "name": "svc",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "List Windows services.",
+      "detailed_description": "List Windows services and their status. The output is useful for filtering by service name or finding stopped services.",
+      "syntax": "svc",
+      "examples": [
+        "svc"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.failed",
+      "name": "failed",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Read recent service failure events.",
+      "detailed_description": "Read recent critical and error events from Service Control Manager in the Windows System log. The default lookback is seven days, capped at 50 events unless you supply different limits.",
+      "syntax": "failed [-Days <int>] [-MaxEvents <int>]",
+      "examples": [
+        "failed [-Days <int>] [-MaxEvents <int>]"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.sysinfo",
+      "name": "sysinfo",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Report workstation information.",
+      "detailed_description": "Queries the local Windows computer through CIM and returns one PowerShell object. It includes the hostname, manufacturer, model, Windows edition, version, build and architecture, processor names, total physical cores and logical processors, and installed RAM in GiB. It also reports the last boot time, elapsed uptime, and the version of PowerShell running the command.\n\nRun it for a quick inventory or pipe it to Select-Object to pull out specific properties. The function reads system information and makes no configuration changes.",
+      "syntax": "sysinfo",
+      "examples": [
+        "sysinfo",
+        "sysinfo | Select-Object OS, Build, RAMGiB, Uptime"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.uptime",
+      "name": "uptime",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Report time since boot.",
+      "detailed_description": "Read the last Windows boot time and calculate elapsed time since boot. Use it to check whether the machine has restarted recently.",
+      "syntax": "uptime",
+      "examples": [
+        "uptime"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.duh",
+      "name": "duh",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Analyze logical directory sizes. Depth controls reporting. Requires PowerShell 7 and skips unsupported reparse points.",
+      "detailed_description": "Measure logical bytes under a directory in PowerShell 7. Depth controls which levels are reported, while deeper files still contribute to totals. Junctions and unsupported reparse points are skipped.",
+      "syntax": "duh [Path] [-Depth <int>]",
+      "examples": [
+        "duh . -Depth 2"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.path",
+      "name": "path",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Display PATH entries.",
+      "detailed_description": "List PATH entries in search order. Choose Process, User, or Machine scope to inspect the current shell's effective list or a stored Windows setting.",
+      "syntax": "path [-Scope <scope>]",
+      "examples": [
+        "path [-Scope <scope>]"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.pathcheck",
+      "name": "pathcheck",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Find PATH issues.",
+      "detailed_description": "Inspect PATH entries for problems such as duplicates and missing directories. Select a scope and use -ProblemsOnly to focus on entries that need attention.",
+      "syntax": "pathcheck [-Scope <scope>] [-ProblemsOnly]",
+      "examples": [
+        "pathcheck [-Scope <scope>] [-ProblemsOnly]"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.pathadd",
+      "name": "pathadd",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Add an entry to PATH, with optional persistence.",
+      "detailed_description": "Add an existing directory to the current process PATH after validating it. With -Persist, also update the user PATH for future processes. Use -WhatIf to see the proposed updates first.",
+      "syntax": "pathadd <directory> [-Persist] [-WhatIf]",
+      "examples": [
+        "pathadd . -WhatIf"
+      ],
+      "notes": [
+        "Adds the directory to the process PATH by default. -Persist also updates the user PATH. Use -WhatIf to preview the changes."
+      ]
+    },
+    {
+      "id": "powershell.mkcd",
+      "name": "mkcd",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Create and enter a directory.",
+      "detailed_description": "Create the specified directory and make it the current PowerShell location. The path is relative to the current location unless you supply an absolute one.",
+      "syntax": "mkcd <path>",
+      "examples": [
+        "mkcd <path>"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.backup",
+      "name": "backup",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Make a timestamped sibling copy. Rejects reparse points and directory roots.",
+      "detailed_description": "Copy a file or directory to a timestamped sibling. The helper rejects directory roots and reparse points in the source tree. Use -WhatIf to preview the copy.",
+      "syntax": "backup <path> [-WhatIf]",
+      "examples": [
+        "backup ./notes.txt -WhatIf"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.which",
+      "name": "which",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Resolve a PowerShell command.",
+      "detailed_description": "Resolve a name using PowerShell command discovery, which can find functions, aliases, cmdlets, and executables. Use -All to see other matches that may be shadowed.",
+      "syntax": "which <name> [-All]",
+      "examples": [
+        "which <name> [-All]"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.wakepc",
+      "name": "wakepc",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Send a wake packet using Windows networking.",
+      "detailed_description": "Send a Wake-on-LAN packet for the configured target using Windows networking. Broadcast and port can be overridden. A successful send does not confirm that the target woke up.",
+      "syntax": "wakepc [-Broadcast <address>] [-Port <port>]",
+      "examples": [
+        "wakepc [-Broadcast <address>] [-Port <port>]"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.syshealth",
+      "name": "syshealth",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Summarize workstation health.",
+      "detailed_description": "Collect a workstation health summary for inspection in PowerShell. Use -Days to control the event lookback and -ProblemsOnly to focus on findings that need attention.",
+      "syntax": "syshealth [-Days <int>] [-ProblemsOnly]",
+      "examples": [
+        "syshealth -ProblemsOnly"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.ff",
+      "name": "ff",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Select a file using FZF.",
+      "detailed_description": "Pick a file from the directory tree with fzf. The file list includes hidden entries except .git, and bat supplies a preview. The selected path is returned to the caller.",
+      "syntax": "ff",
+      "examples": [
+        "ff"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.fcd",
+      "name": "fcd",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Select and enter a directory using FZF.",
+      "detailed_description": "Pick a directory with fzf and switch the current PowerShell location to it. The preview uses eza. Cancelling leaves the current location as it was.",
+      "syntax": "fcd",
+      "examples": [
+        "fcd"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.fv",
+      "name": "fv",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Select a file and open it in Vim.",
+      "detailed_description": "Use the ff file picker, then open the selected path in Vim. Requires Vim on PATH as well as the file picker's dependencies.",
+      "syntax": "fv",
+      "examples": [
+        "fv"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.fsubl",
+      "name": "fsubl",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Select a file and open it in Sublime Text.",
+      "detailed_description": "Use the ff file picker, then pass the selected path to the Sublime Text launcher. Requires subl on PATH.",
+      "syntax": "fsubl",
+      "examples": [
+        "fsubl"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.fcode",
+      "name": "fcode",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Select a file and open it in Visual Studio Code.",
+      "detailed_description": "Use the ff file picker, then pass the selected path to the Visual Studio Code launcher. Requires code on PATH.",
+      "syntax": "fcode",
+      "examples": [
+        "fcode"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.frg",
+      "name": "frg",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Search file contents with ripgrep and FZF and open Vim at the selected line.",
+      "detailed_description": "Run ripgrep as the fzf query changes, with a bat preview for each matching line. Select a match to open its file at that line in Vim.",
+      "syntax": "frg [query]",
+      "examples": [
+        "frg ErrorAction"
+      ],
+      "notes": []
+    },
+    {
+      "id": "powershell.helpme",
+      "name": "helpme",
+      "platform": "powershell",
+      "category": "Reference",
+      "type": "function",
+      "description": "Browse the shared command catalog.",
+      "detailed_description": "Search the shared HelpMe catalog, preview a match, and press Enter to read the documentation. Use --list for text results, --platform to narrow the catalog, and --output to save a selection from the picker.",
+      "syntax": "helpme [query ...] [--list] [--platform <platform>] [--output <path>]",
+      "examples": [
+        "helpme --list --platform powershell",
+        "helpme --version",
+        "helpme --help"
+      ],
+      "notes": [
+        "Platforms are all, powershell, bash, and vim. --output writes the selected documentation to a file in interactive mode."
+      ]
+    },
+    {
+      "id": "bash.ll",
+      "name": "ll",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ls -alFh --color=auto in Bash.",
+      "detailed_description": "Use GNU ls for a long listing with human-readable sizes, hidden names, and file type indicators. Color is applied when appropriate for the output.",
+      "syntax": "ll",
+      "examples": [
+        "ll"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.la",
+      "name": "la",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ls -Ah --color=auto in Bash.",
+      "detailed_description": "List directory entries including dotfiles, excluding the special . and .. entries. Output uses automatic coloring.",
+      "syntax": "la",
+      "examples": [
+        "la"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.l",
+      "name": "l",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ls -CF --color=auto in Bash.",
+      "detailed_description": "Use GNU ls to list visible entries in columns and append file type markers such as a slash for a directory.",
+      "syntax": "l",
+      "examples": [
+        "l"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.parent.2",
+      "name": "..",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd .. in Bash.",
+      "detailed_description": "Change the working directory to its immediate parent. The prompt usually reflects the new location without printing a line of output.",
+      "syntax": "..",
+      "examples": [
+        ".."
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.parent.3",
+      "name": "...",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd ../.. in Bash.",
+      "detailed_description": "Change the working directory to its grandparent by moving up two levels from the current location.",
+      "syntax": "...",
+      "examples": [
+        "..."
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.parent.4",
+      "name": "....",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd ../../.. in Bash.",
+      "detailed_description": "Change the working directory by moving up three levels. Useful when working inside a deeply nested project directory.",
+      "syntax": "....",
+      "examples": [
+        "...."
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.home",
+      "name": "home",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd \"$HOME\" in Bash.",
+      "detailed_description": "Change the current shell's working directory to your home directory. The prompt may be the only visible change after a successful jump.",
+      "syntax": "home",
+      "examples": [
+        "home"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.cdrive",
+      "name": "cdrive",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd /mnt/c in Bash.",
+      "detailed_description": "Change the current working directory to /mnt/c, the WSL mount for the Windows C: drive. The destination must be available to the current shell.",
+      "syntax": "cdrive",
+      "examples": [
+        "cdrive"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.ddrive",
+      "name": "ddrive",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd /mnt/d in Bash.",
+      "detailed_description": "Change the current working directory to /mnt/d, the WSL mount for the Windows D: drive. The destination must be available to the current shell.",
+      "syntax": "ddrive",
+      "examples": [
+        "ddrive"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.edrive",
+      "name": "edrive",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd /mnt/e in Bash.",
+      "detailed_description": "Change the current working directory to /mnt/e, the WSL mount for the Windows E: drive. The destination must be available to the current shell.",
+      "syntax": "edrive",
+      "examples": [
+        "edrive"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.projects",
+      "name": "projects",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd \"$HOME/git\" in Bash.",
+      "detailed_description": "Change to the git subdirectory of your Linux home. This is a working-directory shortcut and requires the directory to exist.",
+      "syntax": "projects",
+      "examples": [
+        "projects"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.dfh",
+      "name": "dfh",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run df -hT in Bash.",
+      "detailed_description": "Show available and used filesystem space in human-readable units and include filesystem types. This reports around mounted filesystems rather than individual directories.",
+      "syntax": "dfh",
+      "examples": [
+        "dfh"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.duh",
+      "name": "duh",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run du -h --max-depth=1 in Bash.",
+      "detailed_description": "Report filesystem blocks used by the target directory and its immediate subdirectories in human-readable units. Deeper descendants contribute to totals. The current directory is used if no target is supplied.",
+      "syntax": "duh",
+      "examples": [
+        "duh"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.mem",
+      "name": "mem",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run free -h in Bash.",
+      "detailed_description": "Show memory and swap usage in human-readable units. The available memory column estimates what can be used without swapping.",
+      "syntax": "mem",
+      "examples": [
+        "mem"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.disks",
+      "name": "disks",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS in Bash.",
+      "detailed_description": "Show block devices and partitions with their sizes, types, filesystem types, and mountpoints. This is useful for seeing how devices are laid out.",
+      "syntax": "disks",
+      "examples": [
+        "disks"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.ips",
+      "name": "ips",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ip -br address in Bash.",
+      "detailed_description": "Display a compact list of interface addresses and link states using iproute2. An interface may show both IPv4 and IPv6 addresses.",
+      "syntax": "ips",
+      "examples": [
+        "ips"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.routes",
+      "name": "routes",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ip route in Bash.",
+      "detailed_description": "Show the Linux IPv4 routing table, including the default route when present. Routes identify the interface and gateway used for matching destinations.",
+      "syntax": "routes",
+      "examples": [
+        "routes"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.ports",
+      "name": "ports",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ss -tuln in Bash.",
+      "detailed_description": "List listening TCP and UDP sockets using numeric addresses and ports. Use listeners if you also need process information.",
+      "syntax": "ports",
+      "examples": [
+        "ports"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.listeners",
+      "name": "listeners",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run sudo ss -tulpn in Bash.",
+      "detailed_description": "List listening TCP and UDP sockets with numeric addresses and owning process information. sudo may prompt for authorization to show process details.",
+      "syntax": "listeners",
+      "examples": [
+        "listeners"
+      ],
+      "notes": [
+        "May prompt for sudo credentials."
+      ]
+    },
+    {
+      "id": "bash.dns",
+      "name": "dns",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run resolvectl status in Bash.",
+      "detailed_description": "Show systemd-resolved status, including per-link and global DNS settings. It requires a working systemd-resolved service in the environment.",
+      "syntax": "dns",
+      "examples": [
+        "dns"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.connections",
+      "name": "connections",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run ss -tunap in Bash.",
+      "detailed_description": "Show TCP and UDP sockets across states, with numeric addresses and process information when permitted. This includes established connections as well as listeners.",
+      "syntax": "connections",
+      "examples": [
+        "connections"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.failed",
+      "name": "failed",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run systemctl --failed in Bash.",
+      "detailed_description": "List failed systemd units. Use the unit name to inspect its status or journal entries. This requires a working systemd manager.",
+      "syntax": "failed",
+      "examples": [
+        "failed"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.services",
+      "name": "services",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run systemctl list-units --type=service --state=running in Bash.",
+      "detailed_description": "List loaded systemd service units whose current state is running. It works when the environment has a functioning systemd manager.",
+      "syntax": "services",
+      "examples": [
+        "services"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.logs",
+      "name": "logs",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run journalctl -p warning -b in Bash.",
+      "detailed_description": "Show warnings and more severe systemd journal messages from the current boot. Use it to review failures and warnings without scanning informational entries.",
+      "syntax": "logs",
+      "examples": [
+        "logs"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.logf",
+      "name": "logf",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run journalctl -f in Bash.",
+      "detailed_description": "Follow new entries in the systemd journal as they arrive. Press Ctrl+C to stop following and return to the shell.",
+      "syntax": "logf",
+      "examples": [
+        "logf"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.bootlogs",
+      "name": "bootlogs",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run journalctl -b in Bash.",
+      "detailed_description": "Show systemd journal records for the current boot across priorities. Output and visibility depend on the journal and your permissions.",
+      "syntax": "bootlogs",
+      "examples": [
+        "bootlogs"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.sysinfo",
+      "name": "sysinfo",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run hostnamectl in Bash.",
+      "detailed_description": "Show basic host and system metadata from hostnamectl, such as the hostname, operating system, kernel, and architecture. This depends on systemd hostnamed.",
+      "syntax": "sysinfo",
+      "examples": [
+        "sysinfo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.aptupdate",
+      "name": "aptupdate",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run sudo apt update in Bash.",
+      "detailed_description": "Refresh the package indexes from configured APT repositories. This uses sudo and network access. Installed packages are not upgraded by this command.",
+      "syntax": "aptupdate",
+      "examples": [
+        "aptupdate"
+      ],
+      "notes": [
+        "May prompt for sudo credentials."
+      ]
+    },
+    {
+      "id": "bash.aptcheck",
+      "name": "aptcheck",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run apt list --upgradable in Bash.",
+      "detailed_description": "List installed packages with upgrades available according to the current local APT indexes. It does not refresh the indexes or install updates.",
+      "syntax": "aptcheck",
+      "examples": [
+        "aptcheck"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.aptsearch",
+      "name": "aptsearch",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run apt search in Bash.",
+      "detailed_description": "Search the local APT package metadata by keyword or pattern. Use this to discover packages before asking aptinfo for a specific package.",
+      "syntax": "aptsearch",
+      "examples": [
+        "aptsearch"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.aptinfo",
+      "name": "aptinfo",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run apt show in Bash.",
+      "detailed_description": "Show package metadata such as version, dependencies, and description for a supplied package name. It reads the local APT metadata without installing the package.",
+      "syntax": "aptinfo",
+      "examples": [
+        "aptinfo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.apthealth",
+      "name": "apthealth",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run sudo dpkg --audit && sudo apt-get check in Bash.",
+      "detailed_description": "Audit the dpkg package database, then check APT dependencies if the audit command succeeds. It may prompt for sudo and does not repair packages automatically.",
+      "syntax": "apthealth",
+      "examples": [
+        "apthealth"
+      ],
+      "notes": [
+        "May prompt for sudo credentials."
+      ]
+    },
+    {
+      "id": "bash.bashconfig",
+      "name": "bashconfig",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run cd \"$HOME/.bashrc.d\" in Bash.",
+      "detailed_description": "Change the working directory to ~/.bashrc.d, where the modular Bash configuration lives. A successful jump usually only changes the prompt. Run ls to see the files.",
+      "syntax": "bashconfig",
+      "examples": [
+        "bashconfig"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.reload",
+      "name": "reload",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run exec bash -l in Bash.",
+      "detailed_description": "Replace the current shell with a new login Bash process. It reads login startup files, and exiting the new shell does not return to the shell it replaced.",
+      "syntax": "reload",
+      "examples": [
+        "reload"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.aliases",
+      "name": "aliases",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run alias in Bash.",
+      "detailed_description": "Print the aliases defined in the current Bash process and their expansions. Use it to inspect what a shortcut will run.",
+      "syntax": "aliases",
+      "examples": [
+        "aliases"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.hist",
+      "name": "hist",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run history in Bash.",
+      "detailed_description": "Show the Bash history list with entry numbers. This can include commands read from the history file as well as commands from the running session.",
+      "syntax": "hist",
+      "examples": [
+        "hist"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.gs",
+      "name": "gs",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run git status --short --branch in Bash.",
+      "detailed_description": "Show the current Git branch and a compact summary of staged, unstaged, and untracked changes. Useful before switching branches or staging files.",
+      "syntax": "gs",
+      "examples": [
+        "gs"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.gd",
+      "name": "gd",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run git diff in Bash.",
+      "detailed_description": "Show the Git diff for unstaged tracked changes by default. Pass Git options or revisions to inspect another comparison, such as staged changes with --cached.",
+      "syntax": "gd",
+      "examples": [
+        "gd"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.gl",
+      "name": "gl",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run git log --oneline --graph --decorate -20 in Bash.",
+      "detailed_description": "Show up to 20 Git commits in a compact graph with branch and tag labels. Pass additional Git log arguments when you want a narrower history.",
+      "syntax": "gl",
+      "examples": [
+        "gl"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.gb",
+      "name": "gb",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run git branch -vv in Bash.",
+      "detailed_description": "List local Git branches with their latest commit and tracking branch, where configured. Ahead or behind counts can reflect the locally known upstream state.",
+      "syntax": "gb",
+      "examples": [
+        "gb"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.e",
+      "name": "e",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run eza --icons=auto --group-directories-first in Bash.",
+      "detailed_description": "List the contents of the current directory or a supplied path with eza. Directories appear first, and icons are displayed automatically when the output supports them.",
+      "syntax": "e",
+      "examples": [
+        "e"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.el",
+      "name": "el",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run eza -lh --icons=auto --group-directories-first --git in Bash.",
+      "detailed_description": "Show a long eza listing with sizes, timestamps, and permissions. In a Git working tree the listing can also show file status, which helps identify changes without opening a separate status view.",
+      "syntax": "el",
+      "examples": [
+        "el"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.ela",
+      "name": "ela",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run eza -lah --icons=auto --group-directories-first --git in Bash.",
+      "detailed_description": "Show a long eza listing that includes hidden names such as dotfiles. Git status indicators are available inside a working tree.",
+      "syntax": "ela",
+      "examples": [
+        "ela"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.et",
+      "name": "et",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run eza --tree --level=2 --icons=auto in Bash.",
+      "detailed_description": "Display directories and files as an indented eza tree, limited to two levels. Use it to scan a project layout without descending through the entire tree.",
+      "syntax": "et",
+      "examples": [
+        "et"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.eta",
+      "name": "eta",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run eza --tree --level=2 --icons=auto --all in Bash.",
+      "detailed_description": "Display an eza tree limited to two levels and include hidden entries. Use it to check where dotfiles and hidden configuration directories sit in a project.",
+      "syntax": "eta",
+      "examples": [
+        "eta"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.b",
+      "name": "b",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run bat --paging=never in Bash.",
+      "detailed_description": "Print file contents with bat and disable its pager. Content goes straight to the terminal or pipeline, with bat's normal formatting rules still in effect.",
+      "syntax": "b",
+      "examples": [
+        "b"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.bplain",
+      "name": "bplain",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run bat --style=plain --paging=never in Bash.",
+      "detailed_description": "Print file contents with bat's plain style and no pager. Useful when you want text without the usual line numbers, header, or grid.",
+      "syntax": "bplain",
+      "examples": [
+        "bplain"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.rgi",
+      "name": "rgi",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run rg --ignore-case in Bash.",
+      "detailed_description": "Search file contents with ripgrep while ignoring case. Pass a pattern and optional paths. Matching lines are printed, and files are left untouched.",
+      "syntax": "rgi",
+      "examples": [
+        "rgi"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.rgh",
+      "name": "rgh",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run rg --hidden in Bash.",
+      "detailed_description": "Search file contents with ripgrep and include hidden files and directories in traversal. Normal ignore rules still apply, so ignored files may remain excluded.",
+      "syntax": "rgh",
+      "examples": [
+        "rgh"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.fdh",
+      "name": "fdh",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "alias",
+      "description": "Run fd --hidden in Bash.",
+      "detailed_description": "Find files or directories by name using fd, including hidden entries. Normal ignore rules still apply. The command prints matching paths.",
+      "syntax": "fdh",
+      "examples": [
+        "fdh"
+      ],
+      "notes": []
+    },
+    {
+      "id": "vim.Esc.Esc",
+      "name": "<Esc><Esc>",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :nohlsearch in Vim.",
+      "detailed_description": "Clear the current search highlighting while keeping the search pattern. The next search or match jump can bring highlighting back.",
+      "syntax": "<Esc><Esc>",
+      "examples": [
+        "<Esc><Esc>"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.clipboard.selection",
+      "name": "Space y",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Copy the visual selection to the system clipboard.",
+      "detailed_description": "In Visual mode, copy the selected text to the system clipboard. You can then paste it into another application without changing the Vim buffer.",
+      "syntax": "Space y",
+      "examples": [
+        "Space y"
+      ],
+      "notes": [
+        "Visual mode.",
+        "Native Windows uses the \"+ register. These mappings require a Vim build with clipboard support."
+      ]
+    },
+    {
+      "id": "vim.clipboard.line",
+      "name": "Space yy",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Copy the current line to the system clipboard.",
+      "detailed_description": "In Normal mode, copy the current line to the system clipboard as linewise text. This also makes it available outside Vim.",
+      "syntax": "Space yy",
+      "examples": [
+        "Space yy"
+      ],
+      "notes": [
+        "Normal mode.",
+        "Native Windows uses the \"+ register. These mappings require a Vim build with clipboard support."
+      ]
+    },
+    {
+      "id": "vim.clipboard.paste",
+      "name": "Space p",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Paste from the system clipboard.",
+      "detailed_description": "Put text from the system clipboard into the current Vim buffer. Native Windows uses Vim’s clipboard register and put command. The WSL configuration uses its clipboard integration to retrieve the text.",
+      "syntax": "Space p",
+      "examples": [
+        "Space p"
+      ],
+      "notes": [
+        "Normal mode.",
+        "Native Windows uses the \"+ register. These mappings require a Vim build with clipboard support."
+      ]
+    },
+    {
+      "id": "vim.Space.w",
+      "name": "Space w",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :write in Vim.",
+      "detailed_description": "Write the current buffer to its associated file. If the buffer has no filename, use :write with a path first.",
+      "syntax": "Space w",
+      "examples": [
+        "Space w"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.q",
+      "name": "Space q",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :quit in Vim.",
+      "detailed_description": "Close the current window or exit Vim if it is the last one. Vim guards against losing unsaved changes.",
+      "syntax": "Space q",
+      "examples": [
+        "Space q"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.x",
+      "name": "Space x",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :wq in Vim.",
+      "detailed_description": "Write the current buffer and close its window. Vim exits when this is the last window.",
+      "syntax": "Space x",
+      "examples": [
+        "Space x"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.C.h",
+      "name": "<C-h>",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke <C-w>h in Vim.",
+      "detailed_description": "Move focus to the split on the left. If there is no split in that direction, focus stays where it is.",
+      "syntax": "<C-h>",
+      "examples": [
+        "<C-h>"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.C.j",
+      "name": "<C-j>",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke <C-w>j in Vim.",
+      "detailed_description": "Move focus to the split below the current one. This changes which buffer receives keyboard input.",
+      "syntax": "<C-j>",
+      "examples": [
+        "<C-j>"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.C.k",
+      "name": "<C-k>",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke <C-w>k in Vim.",
+      "detailed_description": "Move focus to the split above the current one. This changes which buffer receives keyboard input.",
+      "syntax": "<C-k>",
+      "examples": [
+        "<C-k>"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.C.l",
+      "name": "<C-l>",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke <C-w>l in Vim.",
+      "detailed_description": "Move focus to the split on the right. If there is no split in that direction, focus stays where it is.",
+      "syntax": "<C-l>",
+      "examples": [
+        "<C-l>"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.sv",
+      "name": "Space sv",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :vsplit in Vim.",
+      "detailed_description": "Open a vertical, side-by-side split showing the current buffer. The two windows can scroll independently while sharing the same buffer.",
+      "syntax": "Space sv",
+      "examples": [
+        "Space sv"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.sh",
+      "name": "Space sh",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :split in Vim.",
+      "detailed_description": "Open a horizontal split showing the current buffer. The windows are stacked vertically and can scroll independently.",
+      "syntax": "Space sh",
+      "examples": [
+        "Space sh"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.se",
+      "name": "Space se",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke <C-w>= in Vim.",
+      "detailed_description": "Equalize the sizes of split windows where possible. Use this after resizing a window or opening several splits.",
+      "syntax": "Space se",
+      "examples": [
+        "Space se"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.bn",
+      "name": "Space bn",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :bnext in Vim.",
+      "detailed_description": "Show the next listed buffer in the current window. Buffers can be open in Vim even if they are currently out of view.",
+      "syntax": "Space bn",
+      "examples": [
+        "Space bn"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.bp",
+      "name": "Space bp",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :bprevious in Vim.",
+      "detailed_description": "Show the previous listed buffer in the current window. Use it to move backward through the buffer list.",
+      "syntax": "Space bp",
+      "examples": [
+        "Space bp"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.bd",
+      "name": "Space bd",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :bdelete in Vim.",
+      "detailed_description": "Delete the current buffer from the buffer list. This does not delete the file from disk, and Vim protects unsaved changes.",
+      "syntax": "Space bd",
+      "examples": [
+        "Space bd"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.bl",
+      "name": "Space bl",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :ls in Vim.",
+      "detailed_description": "Display the buffer list with buffer numbers and status flags. Use :buffer followed by a number to switch to a listed buffer.",
+      "syntax": "Space bl",
+      "examples": [
+        "Space bl"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.a",
+      "name": "Space a",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke ggVG in Vim.",
+      "detailed_description": "Select the entire current buffer linewise, from its first line to its last. Follow with a Visual-mode operation such as yank.",
+      "syntax": "Space a",
+      "examples": [
+        "Space a"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.indent.left",
+      "name": "<",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Indent left and reselect.",
+      "detailed_description": "Shift selected lines left by one indentation level and reselect them. Repeat the key to keep adjusting the same block.",
+      "syntax": "<",
+      "examples": [
+        "<"
+      ],
+      "notes": [
+        "Visual mode."
+      ]
+    },
+    {
+      "id": "vim.indent.right",
+      "name": ">",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Indent right and reselect.",
+      "detailed_description": "Shift selected lines right by one indentation level and reselect them. Repeat the key to indent the same block further.",
+      "syntax": ">",
+      "examples": [
+        ">"
+      ],
+      "notes": [
+        "Visual mode."
+      ]
+    },
+    {
+      "id": "vim.Space.tw",
+      "name": "Space tw",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :set wrap! in Vim.",
+      "detailed_description": "Toggle wrapping for long lines in the current window. Wrapping changes how text is displayed without inserting line breaks.",
+      "syntax": "Space tw",
+      "examples": [
+        "Space tw"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.tn",
+      "name": "Space tn",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :set relativenumber! in Vim.",
+      "detailed_description": "Toggle relative line numbers in the current window. They make it easier to count lines for motions and edits.",
+      "syntax": "Space tn",
+      "examples": [
+        "Space tn"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.tl",
+      "name": "Space tl",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :set list! in Vim.",
+      "detailed_description": "Toggle list mode to reveal whitespace markers defined by listchars. Useful for spotting tabs and trailing spaces.",
+      "syntax": "Space tl",
+      "examples": [
+        "Space tl"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.ts",
+      "name": "Space ts",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :set spell! in Vim.",
+      "detailed_description": "Toggle spell checking in the current window. Vim highlights suspected misspellings according to the active spell language.",
+      "syntax": "Space ts",
+      "examples": [
+        "Space ts"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.ve",
+      "name": "Space ve",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Edit the Vim startup file.",
+      "detailed_description": "Open the Vim startup file for editing. Native Windows resolves the file through $MYVIMRC; the WSL setup opens ~/.vimrc.",
+      "syntax": "Space ve",
+      "examples": [
+        "Space ve"
+      ],
+      "notes": [
+        "Normal mode.",
+        "Native Windows uses the startup file reported by $MYVIMRC."
+      ]
+    },
+    {
+      "id": "vim.Space.vr",
+      "name": "Space vr",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Source the Vim startup file.",
+      "detailed_description": "Run the Vim startup configuration again in the current session to pick up saved changes. Native Windows sources $MYVIMRC; the WSL setup sources ~/.vimrc.",
+      "syntax": "Space vr",
+      "examples": [
+        "Space vr"
+      ],
+      "notes": [
+        "Normal mode.",
+        "Native Windows uses the startup file reported by $MYVIMRC."
+      ]
+    },
+    {
+      "id": "vim.Space.ff",
+      "name": "Space ff",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Files in Vim.",
+      "detailed_description": "Open an fzf.vim file list for the current directory or a supplied directory. Filter by path and select a result to open it. This Normal-mode shortcut runs :Files.",
+      "syntax": "Space ff",
+      "examples": [
+        "Space ff"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Files",
+      "name": ":Files",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a file from the current or specified directory.",
+      "detailed_description": "Open an fzf.vim file list for the current directory or a supplied directory. Filter by path and select a result to open it.",
+      "syntax": ":Files[!] [directory]",
+      "examples": [
+        ":Files ."
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.fg",
+      "name": "Space fg",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Rg in Vim.",
+      "detailed_description": "Use ripgrep to find matching lines, then use fzf to narrow the results and jump to a match. Requires rg and fzf.vim. This Normal-mode shortcut runs :Rg.",
+      "syntax": "Space fg",
+      "examples": [
+        "Space fg"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Rg",
+      "name": ":Rg",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Run ripgrep and pick a matching location.",
+      "detailed_description": "Use ripgrep to find matching lines, then use fzf to narrow the results and jump to a match. Requires rg and fzf.vim.",
+      "syntax": ":Rg[!] [pattern]",
+      "examples": [
+        ":Rg TODO"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.fb",
+      "name": "Space fb",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Buffers in Vim.",
+      "detailed_description": "Filter the list of open Vim buffers and switch to the one you choose. Ctrl+Alt+X unloads a highlighted buffer from this picker. This Normal-mode shortcut runs :Buffers.",
+      "syntax": "Space fb",
+      "examples": [
+        "Space fb"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Buffers",
+      "name": ":Buffers",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick an open Vim buffer.",
+      "detailed_description": "Filter the list of open Vim buffers and switch to the one you choose. Ctrl+Alt+X unloads a highlighted buffer from this picker.",
+      "syntax": ":Buffers[!] [buffer]",
+      "examples": [
+        ":Buffers"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.fh",
+      "name": "Space fh",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :History in Vim.",
+      "detailed_description": "Browse recently edited files and reopen a selected path. The fzf.vim command also has forms for browsing command and search history. This Normal-mode shortcut runs :History.",
+      "syntax": "Space fh",
+      "examples": [
+        "Space fh"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.History",
+      "name": ":History",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the History plugin command.",
+      "detailed_description": "Browse recently edited files and reopen a selected path. The fzf.vim command also has forms for browsing command and search history.",
+      "syntax": ":History",
+      "examples": [
+        ":History"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.fl",
+      "name": "Space fl",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :BLines in Vim.",
+      "detailed_description": "Search the lines in the current buffer and move the cursor to your selection. Useful for navigating unsaved text as well as file contents. This Normal-mode shortcut runs :BLines.",
+      "syntax": "Space fl",
+      "examples": [
+        "Space fl"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.BLines",
+      "name": ":BLines",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a line from the current buffer.",
+      "detailed_description": "Search the lines in the current buffer and move the cursor to your selection. Useful for navigating unsaved text as well as file contents.",
+      "syntax": ":BLines[!] [query]",
+      "examples": [
+        ":BLines TODO"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.fL",
+      "name": "Space fL",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Lines in Vim.",
+      "detailed_description": "Search lines across loaded buffers and jump to the selected location. Use this to find text across the buffers you already have open. This Normal-mode shortcut runs :Lines.",
+      "syntax": "Space fL",
+      "examples": [
+        "Space fL"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Lines",
+      "name": ":Lines",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a line from loaded buffers.",
+      "detailed_description": "Search lines across loaded buffers and jump to the selected location. Use this to find text across the buffers you already have open.",
+      "syntax": ":Lines[!] [query]",
+      "examples": [
+        ":Lines TODO"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.fc",
+      "name": "Space fc",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Commits in Vim.",
+      "detailed_description": "Browse Git commit history with a preview of the selected commit. Use Ctrl+S to toggle sorting and Ctrl+Y to yank commit hashes. This Normal-mode shortcut runs :Commits.",
+      "syntax": "Space fc",
+      "examples": [
+        "Space fc"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Commits",
+      "name": ":Commits",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Commits plugin command.",
+      "detailed_description": "Browse Git commit history with a preview of the selected commit. Use Ctrl+S to toggle sorting and Ctrl+Y to yank commit hashes.",
+      "syntax": ":Commits",
+      "examples": [
+        ":Commits"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.fs",
+      "name": "Space fs",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :GFiles? in Vim.",
+      "detailed_description": "List files reported by Git status and open a selection in Vim. Useful for finding changed or untracked files in the working tree. This Normal-mode shortcut runs :GFiles?.",
+      "syntax": "Space fs",
+      "examples": [
+        "Space fs"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GFilesStatus",
+      "name": ":GFiles?",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a file from Git status.",
+      "detailed_description": "List files reported by Git status and open a selection in Vim. Useful for finding changed or untracked files in the working tree.",
+      "syntax": ":GFiles[!]?",
+      "examples": [
+        ":GFiles?"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.ft",
+      "name": "Space ft",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :GFiles in Vim.",
+      "detailed_description": "Pick a path from git ls-files inside a repository. The default list focuses on tracked paths, with additional Git options available. This Normal-mode shortcut runs :GFiles.",
+      "syntax": "Space ft",
+      "examples": [
+        "Space ft"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GFiles",
+      "name": ":GFiles",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a file listed by git ls-files.",
+      "detailed_description": "Pick a path from git ls-files inside a repository. The default list focuses on tracked paths, with additional Git options available.",
+      "syntax": ":GFiles[!] [git-ls-files options]",
+      "examples": [
+        ":GFiles"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.Space.fm",
+      "name": "Space fm",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Marks in Vim.",
+      "detailed_description": "Browse Vim marks and jump to the selected saved location. Marks can point to positions in the current file or other files. This Normal-mode shortcut runs :Marks.",
+      "syntax": "Space fm",
+      "examples": [
+        "Space fm"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Marks",
+      "name": ":Marks",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Marks plugin command.",
+      "detailed_description": "Browse Vim marks and jump to the selected saved location. Marks can point to positions in the current file or other files.",
+      "syntax": ":Marks",
+      "examples": [
+        ":Marks"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.fk",
+      "name": "Space fk",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Maps in Vim.",
+      "detailed_description": "List Normal-mode mappings and let you select a mapped action. Review the selected mapping before using it, since mappings can edit files or invoke commands. This Normal-mode shortcut runs :Maps.",
+      "syntax": "Space fk",
+      "examples": [
+        "Space fk"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Maps",
+      "name": ":Maps",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Maps plugin command.",
+      "detailed_description": "List Normal-mode mappings and let you select a mapped action. Review the selected mapping before using it, since mappings can edit files or invoke commands.",
+      "syntax": ":Maps",
+      "examples": [
+        ":Maps"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.fC",
+      "name": "Space fC",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Commands in Vim.",
+      "detailed_description": "Browse available Ex commands and bring a selection to the command line. This helps discover syntax and command names while leaving room to supply arguments. This Normal-mode shortcut runs :Commands.",
+      "syntax": "Space fC",
+      "examples": [
+        "Space fC"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Commands",
+      "name": ":Commands",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Commands plugin command.",
+      "detailed_description": "Browse available Ex commands and bring a selection to the command line. This helps discover syntax and command names while leaving room to supply arguments.",
+      "syntax": ":Commands",
+      "examples": [
+        ":Commands"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.gs",
+      "name": "Space gs",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Git in Vim.",
+      "detailed_description": "Open Fugitive’s Git status window for the current repository. It shows staged, unstaged, and untracked paths and offers file-level actions. This Normal-mode shortcut runs :Git.",
+      "syntax": "Space gs",
+      "examples": [
+        "Space gs"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Git",
+      "name": ":Git",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Git plugin command.",
+      "detailed_description": "Open Fugitive's Git status window when called without arguments. With a Git subcommand, Fugitive runs that subcommand from Vim, with effects determined by the arguments.",
+      "syntax": ":Git",
+      "examples": [
+        ":Git"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.gd",
+      "name": "Space gd",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Gdiffsplit in Vim.",
+      "detailed_description": "Compare the current file with a Git version in a Vim diff split. Inspect highlighted differences side by side or provide an explicit revision or object. This Normal-mode shortcut runs :Gdiffsplit.",
+      "syntax": "Space gd",
+      "examples": [
+        "Space gd"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Gdiffsplit",
+      "name": ":Gdiffsplit",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Gdiffsplit plugin command.",
+      "detailed_description": "Compare the current file with a Git version in a Vim diff split. Inspect highlighted differences side by side or provide an explicit revision or object.",
+      "syntax": ":Gdiffsplit",
+      "examples": [
+        ":Gdiffsplit"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.gb",
+      "name": "Space gb",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Git blame in Vim.",
+      "detailed_description": "Open Fugitive's blame view for the current file. It associates lines with commits and authors to help trace when a change was made.",
+      "syntax": "Space gb",
+      "examples": [
+        "Space gb"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.gl",
+      "name": "Space gl",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Git log --oneline --graph --decorate -20 in Vim.",
+      "detailed_description": "Show up to 20 Git commits in Fugitive with one-line summaries, a commit graph, and branch or tag annotations.",
+      "syntax": "Space gl",
+      "examples": [
+        "Space gl"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.gc",
+      "name": "Space gc",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Git commit in Vim.",
+      "detailed_description": "Start git commit through Fugitive for the current repository. It uses the staged changes and may open a commit-message buffer.",
+      "syntax": "Space gc",
+      "examples": [
+        "Space gc"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.Space.ga",
+      "name": "Space ga",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :Gwrite in Vim.",
+      "detailed_description": "Write the current buffer through Fugitive. For a working-tree file, this writes the file and stages its content in the Git index. This Normal-mode shortcut runs :Gwrite.",
+      "syntax": "Space ga",
+      "examples": [
+        "Space ga"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.Gwrite",
+      "name": ":Gwrite",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the Gwrite plugin command.",
+      "detailed_description": "Write the current buffer through Fugitive. For a working-tree file, this writes the file and stages its content in the Git index.",
+      "syntax": ":Gwrite",
+      "examples": [
+        ":Gwrite"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.hunk.next",
+      "name": "]h",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Go to the next GitGutter hunk.",
+      "detailed_description": "Move the cursor to the next changed block in the current file, according to GitGutter's diff. This Normal-mode shortcut runs :GitGutterNextHunk.",
+      "syntax": "]h",
+      "examples": [
+        "]h"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterNextHunk",
+      "name": ":GitGutterNextHunk",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the GitGutterNextHunk plugin command.",
+      "detailed_description": "Move the cursor to the next changed block in the current file, according to GitGutter's diff.",
+      "syntax": ":GitGutterNextHunk",
+      "examples": [
+        ":GitGutterNextHunk"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.hunk.previous",
+      "name": "[h",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Go to the previous GitGutter hunk.",
+      "detailed_description": "Move the cursor to the previous changed block in the current file, according to GitGutter's diff. This Normal-mode shortcut runs :GitGutterPrevHunk.",
+      "syntax": "[h",
+      "examples": [
+        "[h"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterPrevHunk",
+      "name": ":GitGutterPrevHunk",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the GitGutterPrevHunk plugin command.",
+      "detailed_description": "Move the cursor to the previous changed block in the current file, according to GitGutter's diff.",
+      "syntax": ":GitGutterPrevHunk",
+      "examples": [
+        ":GitGutterPrevHunk"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.hp",
+      "name": "Space hp",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :GitGutterPreviewHunk in Vim.",
+      "detailed_description": "Display the diff for the changed block under the cursor. The preview lets you inspect the additions and deletions before staging or undoing them. This Normal-mode shortcut runs :GitGutterPreviewHunk.",
+      "syntax": "Space hp",
+      "examples": [
+        "Space hp"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterPreviewHunk",
+      "name": ":GitGutterPreviewHunk",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the GitGutterPreviewHunk plugin command.",
+      "detailed_description": "Display the diff for the changed block under the cursor. The preview lets you inspect the additions and deletions before staging or undoing them.",
+      "syntax": ":GitGutterPreviewHunk",
+      "examples": [
+        ":GitGutterPreviewHunk"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.hs",
+      "name": "Space hs",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :GitGutterStageHunk in Vim.",
+      "detailed_description": "Apply the current changed block to the Git index. This stages a portion of the file for a later commit. This Normal-mode shortcut runs :GitGutterStageHunk.",
+      "syntax": "Space hs",
+      "examples": [
+        "Space hs"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterStageHunk",
+      "name": ":GitGutterStageHunk",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the GitGutterStageHunk plugin command.",
+      "detailed_description": "Apply the current changed block to the Git index. This stages a portion of the file for a later commit.",
+      "syntax": ":GitGutterStageHunk",
+      "examples": [
+        ":GitGutterStageHunk"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.hu",
+      "name": "Space hu",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :GitGutterUndoHunk in Vim.",
+      "detailed_description": "Revert the changed block under the cursor in the current buffer. This discards edits in that hunk, so preview the diff first if you need to confirm the scope. This Normal-mode shortcut runs :GitGutterUndoHunk.",
+      "syntax": "Space hu",
+      "examples": [
+        "Space hu"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterUndoHunk",
+      "name": ":GitGutterUndoHunk",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the GitGutterUndoHunk plugin command.",
+      "detailed_description": "Revert the changed block under the cursor in the current buffer. This discards edits in that hunk, so preview the diff first if you need to confirm the scope.",
+      "syntax": ":GitGutterUndoHunk",
+      "examples": [
+        ":GitGutterUndoHunk"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.Space.gt",
+      "name": "Space gt",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Invoke :GitGutterToggle in Vim.",
+      "detailed_description": "Toggle GitGutter's change indicators and processing. The file contents and staged changes stay as they were. This Normal-mode shortcut runs :GitGutterToggle.",
+      "syntax": "Space gt",
+      "examples": [
+        "Space gt"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterToggle",
+      "name": ":GitGutterToggle",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the GitGutterToggle plugin command.",
+      "detailed_description": "Toggle GitGutter's change indicators and processing. The file contents and staged changes stay as they were.",
+      "syntax": ":GitGutterToggle",
+      "examples": [
+        ":GitGutterToggle"
+      ],
+      "notes": [
+        "Requires the corresponding plugin."
+      ]
+    },
+    {
+      "id": "vim.helpme.close",
+      "name": "q",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Close the HelpMe documentation split.",
+      "detailed_description": "Press q in the read-only HelpMe documentation split to close it and return to the original Vim window. This mapping is local to the documentation buffer.",
+      "syntax": "q",
+      "examples": [
+        "q"
+      ],
+      "notes": [
+        "Normal mode.",
+        "Only in the HelpMe documentation buffer."
+      ]
+    },
+    {
+      "id": "vim.helpme.open",
+      "name": "Space ?",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Open the Vim HelpMe picker.",
+      "detailed_description": "Open HelpMe with the Vim platform filter already applied. Type to narrow the list, press Enter to open details, or press Esc to cancel.",
+      "syntax": "Space ?",
+      "examples": [
+        "Space ?"
+      ],
+      "notes": [
+        "Normal mode."
+      ]
+    },
+    {
+      "id": "bash.mkcd",
+      "name": "mkcd",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Create and enter a directory.",
+      "detailed_description": "Create the requested directory and then change to it. Quote paths containing spaces to pass them as a single argument.",
+      "syntax": "mkcd <path>",
+      "examples": [
+        "mkcd <path>"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.backup",
+      "name": "backup",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Make a timestamped sibling copy with cp -aT, preserving symlinks.",
+      "detailed_description": "Create a timestamped copy beside the supplied path using cp -aT. It preserves symlinks and refuses an existing destination, including a symlink.",
+      "syntax": "backup <path>",
+      "examples": [
+        "backup ./notes.txt"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.path",
+      "name": "path",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Display numbered PATH entries.",
+      "detailed_description": "Print the current PATH as numbered entries in search order. Earlier directories are normally searched first when Bash resolves executables.",
+      "syntax": "path",
+      "examples": [
+        "path"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.pathcheck",
+      "name": "pathcheck",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Check PATH for duplicate, missing and unsafe entries.",
+      "detailed_description": "Inspect the current PATH for duplicates, missing directories, and unsafe entries. Use the results to investigate lookup problems before changing your shell configuration.",
+      "syntax": "pathcheck",
+      "examples": [
+        "pathcheck"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.portcheck",
+      "name": "portcheck",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Find processes listening on a local port using sudo and ss.",
+      "detailed_description": "Look for local listeners on the supplied port by calling ss with sudo. It can reveal processes bound to that port and does not test remote connectivity.",
+      "syntax": "portcheck <port>",
+      "examples": [
+        "portcheck 443"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.syshealth",
+      "name": "syshealth",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Summarize WSL system health.",
+      "detailed_description": "Show a local health overview for the Ubuntu WSL environment. Use the individual memory, disk, service, and log helpers when a high-level finding needs more detail.",
+      "syntax": "syshealth",
+      "examples": [
+        "syshealth"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.wslinfo",
+      "name": "wslinfo",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Report WSL environment details.",
+      "detailed_description": "Report facts about the running WSL environment. Use it to confirm that the shell is in the expected Linux environment when troubleshooting Windows integration.",
+      "syntax": "wslinfo",
+      "examples": [
+        "wslinfo"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.wakepc",
+      "name": "wakepc",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Call the native Windows Wake-on-LAN helper.",
+      "detailed_description": "Invoke the native Windows Wake-on-LAN helper from WSL. It depends on Windows interop and sends a packet via the Windows environment.",
+      "syntax": "wakepc",
+      "examples": [
+        "wakepc"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.helpme",
+      "name": "helpme",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Browse the shared command catalog.",
+      "detailed_description": "Search the shared HelpMe catalog, preview a match, and press Enter to read the documentation. Use --list for text results, --platform to narrow the catalog, and --output to save a selection from the picker.",
+      "syntax": "helpme [--platform {all,powershell,bash,vim}] [--list] [--output <path>] [query ...]",
+      "examples": [
+        "helpme --help",
+        "helpme --version",
+        "helpme --list --platform bash portcheck",
+        "helpme --platform vim --output ./helpme-selection.txt"
+      ],
+      "notes": [
+        "Use -h or --help to display usage and --version to display the version.",
+        "By default, HelpMe opens an interactive FZF picker across all platforms.",
+        "Use --list to print matching entries without opening the picker.",
+        "In interactive mode, --output writes the selected documentation to the given path."
+      ]
+    },
+    {
+      "id": "bash.z",
+      "name": "z",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Jump to a directory tracked by Zoxide.",
+      "detailed_description": "Jump to a directory tracked by Zoxide, using optional keywords to narrow the match. The database is based on directory visits recorded by the shell integration.",
+      "syntax": "z [keywords]",
+      "examples": [
+        "z logs"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bash.zi",
+      "name": "zi",
+      "platform": "bash",
+      "category": "Reference",
+      "type": "function",
+      "description": "Pick a Zoxide directory interactively.",
+      "detailed_description": "Use an interactive picker to choose from matching directory visits recorded by Zoxide. Selection changes the current working directory.",
+      "syntax": "zi [keywords]",
+      "examples": [
+        "zi [keywords]"
+      ],
+      "notes": []
+    },
+    {
+      "id": "vim.command.HelpMe",
+      "name": ":HelpMe",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Browse Vim entries.",
+      "detailed_description": "Open the HelpMe picker for Vim commands and mappings. An optional query seeds the search. Enter opens a read-only documentation split.",
+      "syntax": ":HelpMe [query]",
+      "examples": [
+        ":HelpMe [query]"
+      ],
+      "notes": [
+        "Requires Vim terminal support."
+      ]
+    },
+    {
+      "id": "vim.command.HelpMeAll",
+      "name": ":HelpMeAll",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Browse all platforms.",
+      "detailed_description": "Open the HelpMe picker across Bash, PowerShell, and Vim. Type an optional initial query or browse the full shared catalog. Enter opens a read-only documentation split.",
+      "syntax": ":HelpMeAll [query]",
+      "examples": [
+        ":HelpMeAll [query]"
+      ],
+      "notes": [
+        "Requires Vim terminal support."
+      ]
+    },
+    {
+      "id": "powershell.Ctrl.T",
+      "name": "Ctrl+T",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "FZF path selection.",
+      "detailed_description": "Open PSFzf path selection from the command line and insert the selected path into the current input. The command stays available for editing.",
+      "syntax": "Ctrl+T",
+      "examples": [
+        "Ctrl+T"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Ctrl.R",
+      "name": "Ctrl+R",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "FZF history search.",
+      "detailed_description": "Search command history through PSFzf. Selecting a result puts the old command on the current line so it can be reviewed or edited.",
+      "syntax": "Ctrl+R",
+      "examples": [
+        "Ctrl+R"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Alt.C",
+      "name": "Alt+C",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "FZF directory selection.",
+      "detailed_description": "Open PSFzf directory selection and set the current PowerShell location to the chosen directory.",
+      "syntax": "Alt+C",
+      "examples": [
+        "Alt+C"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.UpArrow",
+      "name": "UpArrow",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Search older matching history.",
+      "detailed_description": "Move backward through history entries matching the text already typed. Press it repeatedly to move toward older matches.",
+      "syntax": "UpArrow",
+      "examples": [
+        "UpArrow"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.DownArrow",
+      "name": "DownArrow",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Search newer matching history.",
+      "detailed_description": "Move forward through matching history after searching backward. Press it repeatedly to move toward newer matches.",
+      "syntax": "DownArrow",
+      "examples": [
+        "DownArrow"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Tab",
+      "name": "Tab",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Menu completion.",
+      "detailed_description": "Open PSReadLine's menu of completions for the current token. Use it to select among available paths, commands, or parameter names.",
+      "syntax": "Tab",
+      "examples": [
+        "Tab"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Ctrl.Backspace",
+      "name": "Ctrl+Backspace",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Delete the preceding word.",
+      "detailed_description": "Remove the word or word fragment immediately before the cursor. Text after the cursor stays available for further editing.",
+      "syntax": "Ctrl+Backspace",
+      "examples": [
+        "Ctrl+Backspace"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Ctrl.Delete",
+      "name": "Ctrl+Delete",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Delete the following word.",
+      "detailed_description": "Remove the word or word fragment immediately after the cursor. This edits the command line without running it.",
+      "syntax": "Ctrl+Delete",
+      "examples": [
+        "Ctrl+Delete"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Ctrl.D",
+      "name": "Ctrl+D",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Delete a character or exit.",
+      "detailed_description": "Delete the character at the cursor. On an empty input line this binding exits the current PowerShell session.",
+      "syntax": "Ctrl+D",
+      "examples": [
+        "Ctrl+D"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "powershell.Ctrl.F",
+      "name": "Ctrl+F",
+      "platform": "powershell",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Move forward a word.",
+      "detailed_description": "Move the cursor forward by a word according to PSReadLine's word boundaries. Use it to reach a later argument without changing the text.",
+      "syntax": "Ctrl+F",
+      "examples": [
+        "Ctrl+F"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "bash.Ctrl.T",
+      "name": "Ctrl+T",
+      "platform": "bash",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Insert a path selected using FZF.",
+      "detailed_description": "Open the fzf path picker and insert the chosen path into the current Bash input. This lets you build a command around the path before executing it.",
+      "syntax": "Ctrl+T",
+      "examples": [
+        "Ctrl+T"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "bash.Ctrl.R",
+      "name": "Ctrl+R",
+      "platform": "bash",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Search history with FZF.",
+      "detailed_description": "Use fzf to search the Bash history list. The chosen command is restored to the input line for review or editing.",
+      "syntax": "Ctrl+R",
+      "examples": [
+        "Ctrl+R"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "bash.Alt.C",
+      "name": "Alt+C",
+      "platform": "bash",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Select and enter a directory.",
+      "detailed_description": "Open the fzf directory picker and change to the chosen directory in the current Bash shell.",
+      "syntax": "Alt+C",
+      "examples": [
+        "Alt+C"
+      ],
+      "notes": [
+        "Interactive shell."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.T",
+      "name": "Ctrl+T",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Open selection in a new tab.",
+      "detailed_description": "Open a compatible selection from an fzf.vim picker in a new tab page. Useful when you want to keep the current layout visible in its own tab.",
+      "syntax": "Ctrl+T",
+      "examples": [
+        "Ctrl+T"
+      ],
+      "notes": [
+        "Applies in fzf.vim pickers when the selected item supports the configured split action. HelpMe uses a separate picker."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.X",
+      "name": "Ctrl+X",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Open selection in a horizontal split.",
+      "detailed_description": "Open a compatible fzf.vim selection in a horizontal split below or above the current window, depending on Vim's split settings.",
+      "syntax": "Ctrl+X",
+      "examples": [
+        "Ctrl+X"
+      ],
+      "notes": [
+        "Applies in fzf.vim pickers when the selected item supports the configured split action. HelpMe uses a separate picker."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.V",
+      "name": "Ctrl+V",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Open selection in a vertical split.",
+      "detailed_description": "Open a compatible fzf.vim selection in a vertical split beside the current window.",
+      "syntax": "Ctrl+V",
+      "examples": [
+        "Ctrl+V"
+      ],
+      "notes": [
+        "Applies in fzf.vim pickers when the selected item supports the configured split action. HelpMe uses a separate picker."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.Slash",
+      "name": "Ctrl+/",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Toggle the preview pane.",
+      "detailed_description": "Show or hide the preview pane in an fzf.vim picker that provides a preview. This leaves the current query and selection in place.",
+      "syntax": "Ctrl+/",
+      "examples": [
+        "Ctrl+/"
+      ],
+      "notes": [
+        "In fzf.vim pickers that offer a preview."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.Alt.X",
+      "name": "Ctrl+Alt+X",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Unload the selected Vim buffer.",
+      "detailed_description": "Unload the highlighted buffer from the :Buffers picker and remove it from the visible results. Use it when cleaning up open buffers.",
+      "syntax": "Ctrl+Alt+X",
+      "examples": [
+        "Ctrl+Alt+X"
+      ],
+      "notes": [
+        "Inside :Buffers."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.S",
+      "name": "Ctrl+S",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Toggle result sorting.",
+      "detailed_description": "Toggle fzf result sorting while browsing :Commits or :BCommits. This lets you switch between ranked results and the original listing order.",
+      "syntax": "Ctrl+S",
+      "examples": [
+        "Ctrl+S"
+      ],
+      "notes": [
+        "Inside :Commits or :BCommits."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.Y",
+      "name": "Ctrl+Y",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Yank the selected commit hashes.",
+      "detailed_description": "Copy the selected Git commit hashes from :Commits or :BCommits so they can be pasted elsewhere.",
+      "syntax": "Ctrl+Y",
+      "examples": [
+        "Ctrl+Y"
+      ],
+      "notes": [
+        "Inside :Commits or :BCommits."
+      ]
+    },
+    {
+      "id": "vim.Ctrl.D",
+      "name": "Ctrl+D",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Open a diff for the selected commit.",
+      "detailed_description": "Open a diff for the chosen revision while browsing :BCommits. This helps inspect how that commit changed the current file.",
+      "syntax": "Ctrl+D",
+      "examples": [
+        "Ctrl+D"
+      ],
+      "notes": [
+        "Inside :BCommits."
+      ]
+    },
+    {
+      "id": "vim.y.Ctrl.G",
+      "name": "y<C-G>",
+      "platform": "vim",
+      "category": "Shortcuts",
+      "type": "keymap",
+      "description": "Yank the Git object reference for the current buffer into the selected register.",
+      "detailed_description": "Yank Fugitive's Git object reference for the current buffer into the active register. Use it when you need to reuse that object name.",
+      "syntax": "y<C-G>",
+      "examples": [
+        "y<C-G>"
+      ],
+      "notes": [
+        "Normal mode. Requires Fugitive."
+      ]
+    },
+    {
+      "id": "vim.command.FZF",
+      "name": ":FZF",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open the fzf file picker.",
+      "detailed_description": "Open the fzf plugin's basic file picker. An optional directory changes the search location, and optional arguments can adjust fzf behavior.",
+      "syntax": ":FZF[!] [options] [directory]",
+      "examples": [
+        ":FZF"
+      ],
+      "notes": [
+        "Requires fzf."
+      ]
+    },
+    {
+      "id": "vim.command.RG",
+      "name": ":RG",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Search with ripgrep and update results as the query changes.",
+      "detailed_description": "Run ripgrep again as you change the input in the fzf picker. Select a match to jump to the file and line.",
+      "syntax": ":RG[!] [query]",
+      "examples": [
+        ":RG TODO"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.command.BCommits",
+      "name": ":BCommits",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a commit affecting the current file.",
+      "detailed_description": "Browse Git commits affecting the current file, with a commit preview. Use Ctrl+D on a selection to open a diff.",
+      "syntax": ":BCommits[!] [git-log options]",
+      "examples": [
+        ":BCommits"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.command.Tags",
+      "name": ":Tags",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a tag from the project tags.",
+      "detailed_description": "Pick a symbol from project tags and jump to its definition. This depends on a tag source available to fzf.vim.",
+      "syntax": ":Tags[!] [query]",
+      "examples": [
+        ":Tags"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.command.Helptags",
+      "name": ":Helptags",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick a Vim help topic.",
+      "detailed_description": "Search Vim help tag names and open the chosen topic in a help window. Useful when you know part of an option or command name.",
+      "syntax": ":Helptags[!]",
+      "examples": [
+        ":Helptags"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.command.Windows",
+      "name": ":Windows",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Pick an open Vim window.",
+      "detailed_description": "Filter the list of Vim windows and move focus to the one you select. This is useful when several splits or tab pages are open.",
+      "syntax": ":Windows[!]",
+      "examples": [
+        ":Windows"
+      ],
+      "notes": [
+        "Requires fzf.vim."
+      ]
+    },
+    {
+      "id": "vim.command.Gedit",
+      "name": ":Gedit",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Open a Git object in the current window.",
+      "detailed_description": "Open a Git object in the current Vim window. For example, HEAD:% opens the committed version of the current file for inspection.",
+      "syntax": ":Gedit[!] [object]",
+      "examples": [
+        ":Gedit HEAD:%"
+      ],
+      "notes": [
+        "Requires Fugitive."
+      ]
+    },
+    {
+      "id": "vim.command.Ggrep",
+      "name": ":Ggrep",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Search with git grep and populate the quickfix list.",
+      "detailed_description": "Search repository contents with git grep through Fugitive and put the matches in the quickfix list. Use quickfix navigation to visit successive matches.",
+      "syntax": ":Ggrep[!] [git-grep arguments]",
+      "examples": [
+        ":Ggrep TODO"
+      ],
+      "notes": [
+        "Requires Fugitive."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterQuickFix",
+      "name": ":GitGutterQuickFix",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Populate the quickfix list with Git hunks.",
+      "detailed_description": "Populate the quickfix list with GitGutter hunks. This gives you a list of changed locations that you can navigate with quickfix commands.",
+      "syntax": ":GitGutterQuickFix",
+      "examples": [
+        ":GitGutterQuickFix"
+      ],
+      "notes": [
+        "Requires GitGutter."
+      ]
+    },
+    {
+      "id": "vim.command.GitGutterBufferToggle",
+      "name": ":GitGutterBufferToggle",
+      "platform": "vim",
+      "category": "Reference",
+      "type": "command",
+      "description": "Toggle GitGutter for the current buffer.",
+      "detailed_description": "Enable or disable GitGutter for the current buffer. Other buffers retain their own GitGutter state.",
+      "syntax": ":GitGutterBufferToggle",
+      "examples": [
+        ":GitGutterBufferToggle"
+      ],
+      "notes": [
+        "Requires GitGutter."
+      ]
+    }
+  ]
+}
