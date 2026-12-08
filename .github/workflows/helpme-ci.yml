@@ -24,4 +24,12 @@ jobs:
       - name: Validate the HelpMe catalog
         run: python3 -B Tools/helpme/validate_catalog.py Documentation/commands.json
 
+      - name: Build the offline HTML reference
+        run: python3 -B Tools/helpme/export_html.py Documentation/commands.json build/HelpMe.html
 
+      - name: Upload the HTML reference
+        uses: actions/upload-artifact@v7
+        with:
+          name: helpme-html
+          path: build/HelpMe.html
+          if-no-files-found: error
