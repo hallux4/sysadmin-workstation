@@ -1,0 +1,27 @@
+name: HelpMe CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      # Make the repository files available on the hosted runner.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Run unit tests
+        run: python3 -B -m unittest discover -s tests -v
+
+      - name: Validate the HelpMe catalog
+        run: python3 -B Tools/helpme/validate_catalog.py Documentation/commands.json
+
+
